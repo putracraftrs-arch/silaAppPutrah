@@ -38,7 +38,7 @@
             <div class="container">
                 <h1>Ajukan Layanan Akademik</h1>
                 <p class="section-desc">Lengkapi form di bawah untuk mengajukan layanan akademik Anda.</p>
-                <form action="#" method="post" target="_self" class="form-card">
+                <form action="#" class="form-card" onsubmit="return validasiForm()">
                     <fieldset>
                         <legend>Data Pengajuan</legend>
                         <!-- Field: Nama, Nim, Prodi, Layanan, Tanggal, Keterangan, Button -->
@@ -46,7 +46,7 @@
                         <!-- Nama -->
                         <div class="form-group">
                             <label for="namalengkap">Nama Lengkap</label>
-                            <input type="text" id="namalengkap" name="namalengkap" placeholder="Masukkan nama anda.." required>
+                            <input type="text" id="namalengkap" name="namalengkap" placeholder="Masukkan nama anda..">
                         </div>
 
                         <!-- Nim dan Prodi -->
@@ -54,12 +54,12 @@
                             <!-- NIM -->
                             <div class="form-group">
                                 <label for="NIM">NIM</label>
-                                <input type="text" id="NIM" name="NIM" placeholder="Contoh: 22497240.." required>
+                                <input type="text" id="NIM" name="NIM" placeholder="Contoh: 22497240..">
                             </div>
                             <!-- Prodi -->
                             <div class="form-group">
                                 <label for="prodi">Program Studi</label>
-                                <select name="prodi" id="prodi" required>
+                                <select name="prodi" id="prodi">
                                     <option disabled selected>- Pilih Program Studi -</option>
                                     <option value="Sistem Informasi">Sistem Informasi</option>
                                     <option value="Teknik Informasi">Teknik Informasi</option>
@@ -74,7 +74,7 @@
                             <!-- layanan -->
                             <div class="form-group">
                                 <label for="layanan">Jenis Layanan</label>
-                                <select name="layanan" id="layanan" required>
+                                <select name="layanan" id="layanan">
                                     <option selected disabled>- Jenis Layanan -</option>
                                     <option value="SKA">SKA - Surat Aktif Kuliah</option>
                                     <option value="CAK">CAK - Cuti Akademik</option>
@@ -86,7 +86,7 @@
                             <!-- tanggal -->
                             <div class="form-group">
                                 <label for="tanggal">Tanggal Pengajuan</label>
-                                <input type="date" id="tanggal" name="tanggal" required>
+                                <input type="date" id="tanggal" name="tanggal">
                             </div>
                           </div>
 
@@ -129,6 +129,8 @@
             </div>
         </div>
     </footer>
+
+<script src="js/script.js"></script>
 
 </body>
 
